@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:food="http://example.org/food#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://example.org/food#Red_Wine">
+    <rdf:type rdf:resource="http://example.org/food#Wine"/>
+    <food:pairsWith rdf:resource="http://example.org/food#Sourdough"/>
+    <food:pairsWith rdf:resource="http://example.org/food#Rye_Bread"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/food#Ciabatta">
+    <rdf:type rdf:resource="http://example.org/food#Bread"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/food#Sourdough">
+    <rdf:type rdf:resource="http://example.org/food#Bread"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/food#Bread">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/food#Baguette">
+    <rdf:type rdf:resource="http://example.org/food#Bread"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/food#Brioche">
+    <rdf:type rdf:resource="http://example.org/food#Bread"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/food#Rose_Wine">
+    <rdf:type rdf:resource="http://example.org/food#Wine"/>
+    <food:pairsWith rdf:resource="http://example.org/food#Focaccia"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/food#pairsWith">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/food#Wine"/>
+    <rdfs:range rdf:resource="http://example.org/food#Bread"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/food#Rye_Bread">
+    <rdf:type rdf:resource="http://example.org/food#Bread"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/food#Wine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/food#White_Wine">
+    <rdf:type rdf:resource="http://example.org/food#Wine"/>
+    <food:pairsWith rdf:resource="http://example.org/food#Baguette"/>
+    <food:pairsWith rdf:resource="http://example.org/food#Ciabatta"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/food#Focaccia">
+    <rdf:type rdf:resource="http://example.org/food#Bread"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/food#Sparkling_Wine">
+    <rdf:type rdf:resource="http://example.org/food#Wine"/>
+    <food:pairsWith rdf:resource="http://example.org/food#Brioche"/>
+  </rdf:Description>
+</rdf:RDF>
